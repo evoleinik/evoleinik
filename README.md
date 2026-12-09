@@ -1,6 +1,6 @@
 ### Hi, I'm Evgeny
 
-Co-founder and CTO of [AirShelf](https://airshelf.com), based in Singapore. AirShelf makes a seller's products answerable by AI agents, with a source link behind every fact.
+Co-founder and CTO of [AirShelf](https://airshelf.com), based in Singapore. *Make every AI your Storefront.*
 
 **AirShelf, open source**
 - [claude-commerce-catalog](https://github.com/airshelf/claude-commerce-catalog) - real cross-vendor products for Claude commerce agents, with a source receipt behind every fact
